@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "森林质量精准提升招投标商机雷达"
+display_name_en: "Forest Quality Precision Improvement Tender Radar"
+short_description: "森林质量精准提升招中标快查，核验林分现状、作业设计、抚育改培、验收和金额口径"
+description: "查询森林质量精准提升、森林质量提升、林分质量提升、低效林改造、森林抚育及明确相关的调查设计、补植改培、结构调整、近自然经营、监理监测和验收审计等招中标线索。默认全国近30天第1页，按需核验提升对象、林班小班与面积、林分类型与现状、目标指标、作业设计、抚育改培措施、苗木物资、工期验收、资质人员和金额口径；区分调查设计、抚育间伐、补植改培、低效林改造、配套采购、监理监测和验收服务，不把普通造林绿化、商业采伐、未明确质量提升的一般管护、单纯苗木设备采购或森林防火病虫害项目默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机或质量提升成效结论。"
+default_prompt: "使用 $forest-quality-precision-improvement-radar 查询森林质量精准提升招投标商机，默认全国近30天第1页，并按需核验林分现状、作业设计、抚育改培、验收和金额口径。"
+examples_zh:
+- "查询福建近30天森林质量精准提升招投标商机，先展示第1页，并按调查设计、抚育间伐、补植改培、低效林改造、监理监测和验收服务分类。"
+- "核验我提供的森林质量提升公告，整理提升对象、林班小班、面积与林分现状、目标指标、作业设计、抚育改培措施、苗木物资、工期验收、资质人员和价格口径。"
+- "分析森林质量精准提升招中标情况，未指定时间时默认近6个月，区分调查设计、森林抚育、补植改培、低效林改造、配套采购、监理监测和验收审计，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find forest quality precision improvement tender opportunities in Fujian from the past 30 days, starting with page one and grouping survey or design, tending or thinning, enrichment planting, low-efficiency forest transformation, supervision or monitoring, and acceptance services."
+- "Check my forest quality improvement notice for stated target stands, compartments and area, stand condition, improvement objectives, operation design, tending or transformation measures, seedlings and materials, schedule and acceptance, personnel qualifications, and price basis."
+- "Analyze forest quality precision improvement tenders and awards, defaulting to the past six calendar months when unspecified, separating survey and design, forest tending, enrichment or transformation, supporting procurement, supervision or monitoring, and acceptance or audit while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "森林质量精准提升招投标商机雷达"
+  short_description: "森林质量精准提升招中标快查，核验林分现状、作业设计、抚育改培、验收和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $forest-quality-precision-improvement-radar 查询森林质量精准提升招投标商机，默认全国近30天第1页，并按需核验林分现状、作业设计、抚育改培、验收和金额口径。"
